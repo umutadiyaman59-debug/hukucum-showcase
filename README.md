@@ -8,7 +8,9 @@ I co-founded Hukuçum to help people understand legal documents and give small p
 
 ## One word can change the work
 
-Imagine a lease renewal. The first version says “Payment is due **after** delivery.” The next says “Payment is due **before** delivery.” The price stayed the same. The order of obligations changed.
+![Illustrated example of the changed payment clause](docs/compare.svg)
+
+Imagine a supply contract. The first version says “Payment is due **after** delivery.” The next says “Payment is due **before** delivery.” The price stayed the same. The order of obligations changed.
 
 1. **Compare** the two documents and read the changed sentence in context.
 2. **Check** which jurisdiction applies. The language of the question alone cannot tell you.

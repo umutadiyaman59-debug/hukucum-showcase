@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" font-family="Segoe UI,Arial,sans-serif" role="img" aria-label="Fictional example. Payment after delivery changes to before delivery. Check the clause.">
+<style>@keyframes show{0%,10%{opacity:.1}35%,90%{opacity:1}100%{opacity:.1}}@media(prefers-reduced-motion:no-preference){#changed{animation:show 6s infinite}#question{animation:show 6s .65s infinite}}</style>
+<rect width="960" height="280" rx="25" fill="#0d1924"/>
+<g font-size="23" fill="#7ce8d7"><text x="44" y="52">01   /   CONTRACT A</text><text x="504" y="52">02   /   CONTRACT B</text></g>
+<g fill="#fff5e4" font-size="32"><text x="44" y="108">Payment is due</text><text x="504" y="108">Payment is due</text><text x="44" y="153">after delivery.</text><text x="504" y="153">before delivery.</text></g>
+<g id="changed"><rect x="497" y="119" width="106" height="46" rx="5" fill="#ffbc59" opacity=".25"/><path d="M44 143H108M501 164H600" stroke="#ffbc59" stroke-width="3"/></g>
+<path d="M44 190H916" stroke="#335064"/><text id="question" x="44" y="242" font-size="29" fill="#ffca77">Review   /   Does payment now come before delivery?</text></svg>
